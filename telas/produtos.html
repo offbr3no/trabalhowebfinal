@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <!-- ================= CONFIGURAÇÕES ================= -->
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <!-- TÍTULO -->
+    <title>Produtos</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+          href="../css/estilo.css">
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script type="text/javascript">
+
+        /* ================= ALERTA ================= */
+
+        // Mensagem exibida ao abrir a página
+        alert('Conheça nossos produtos!');
+
+
+
+        /* ================= FUNÇÃO POPUP ================= */
+
+        /*
+            Função responsável por abrir
+            a página popup com os detalhes
+            do produto
+        */
+
+        function abrirDetalhes(nome, imagem, descricao) {
+
+            // Cria a URL enviando os dados do produto
+            let url =
+            `popup.html?produto=${encodeURIComponent(nome)}
+            &imagem=${encodeURIComponent(imagem)}
+            &descricao=${encodeURIComponent(descricao)}`;
+
+            // Abre a janela popup
+            window.open(
+                url,
+                "_blank",
+                "width=850,height=450"
+            );
+        }
+
+    </script>
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <!-- LOGO -->
+        <img src="../img/simbolonike.png"
+             class="logo"
+             alt="Logo Nike">
+
+        <!-- MENU -->
+        <nav>
+
+            <ul>
+
+                <!-- HOME -->
+                <li>
+                    <a href="../index.html">
+                        Home
+                    </a>
+                </li>
+
+                <!-- PRODUTOS -->
+                <li>
+                    <a href="produtos.html"
+                       class="ativo">
+
+                        Produtos
+
+                    </a>
+                </li>
+
+                <!-- CONTATOS -->
+                <li>
+                    <a href="contatos.html">
+                        Contatos
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- ================= PRODUTOS ================= -->
+
+    <section class="produtos">
+
+        <!-- TÍTULO -->
+        <h2 class="titulos">
+            Produtos
+        </h2>
+
+        <!-- ================= DATA ATUAL ================= -->
+
+        <p class="dataAtual">
+
+            <script>
+
+                // Cria um objeto de data
+                let data = new Date();
+
+                // Dias da semana
+                let diaSemana = [
+                    'Domingo',
+                    'Segunda-Feira',
+                    'Terça-Feira',
+                    'Quarta-Feira',
+                    'Quinta-Feira',
+                    'Sexta-Feira',
+                    'Sábado'
+                ];
+
+                // Meses do ano
+                let mes = [
+                    'Janeiro',
+                    'Fevereiro',
+                    'Março',
+                    'Abril',
+                    'Maio',
+                    'Junho',
+                    'Julho',
+                    'Agosto',
+                    'Setembro',
+                    'Outubro',
+                    'Novembro',
+                    'Dezembro'
+                ];
+
+                // Exibe a data formatada
+                document.write(
+                    diaSemana[data.getDay()] + ', ' +
+                    data.getDate() + ' de ' +
+                    mes[data.getMonth()] + ' de ' +
+                    data.getFullYear()
+                );
+
+            </script>
+
+        </p>
+
+        <!-- ================= LISTA PRODUTOS ================= -->
+
+        <div class="lista_produtos">
+
+            <!-- ================= PRODUTO 1 ================= -->
+
+            <div class="produto"
+                 onclick="abrirDetalhes(
+                 'Tênis Nike Air',
+                 '../img/nikeair.png',
+                 'Conforto e estilo para o dia a dia.'
+                 )">
+
+                <img src="../img/nikeair.png"
+                     alt="Tênis Nike Air">
+
+                <h3>
+                    Tênis Nike Air
+                </h3>
+
+                <p>
+                    Conforto e estilo para o dia a dia.
+                </p>
+
+            </div>
+
+            <!-- ================= PRODUTO 2 ================= -->
+
+            <div class="produto"
+                 onclick="abrirDetalhes(
+                 'Nike Revolution',
+                 '../img/nikerevolution.png',
+                 'Ideal para corrida e treinos.'
+                 )">
+
+                <img src="../img/nikerevolution.png"
+                     alt="Nike Revolution">
+
+                <h3>
+                    Nike Revolution
+                </h3>
+
+                <p>
+                    Ideal para corrida e treinos.
+                </p>
+
+            </div>
+
+            <!-- ================= PRODUTO 3 ================= -->
+
+            <div class="produto"
+                 onclick="abrirDetalhes(
+                 'Camiseta Da Seleção',
+                 '../img/camisetaseleção.png',
+                 'Modelo clássico e esportivo.'
+                 )">
+
+                <img src="../img/camisetaseleção.png"
+                     alt="Camiseta Da Seleção">
+
+                <h3>
+                    Camiseta Da Seleção
+                </h3>
+
+                <p>
+                    Modelo clássico e esportivo.
+                </p>
+
+            </div>
+
+            <!-- ================= PRODUTO 4 ================= -->
+
+            <div class="produto"
+                 onclick="abrirDetalhes(
+                 'Nike Air Max',
+                 '../img/nikeairmax.png',
+                 'Amortecimento máximo e design moderno.'
+                 )">
+
+                <img src="../img/nikeairmax.png"
+                     alt="Nike Air Max">
+
+                <h3>
+                    Nike Air Max
+                </h3>
+
+                <p>
+                    Amortecimento máximo e design moderno.
+                </p>
+
+            </div>
+
+            <!-- ================= PRODUTO 5 ================= -->
+
+            <div class="produto"
+                 onclick="abrirDetalhes(
+                 'Nike Tech',
+                 '../img/niketech.png',
+                 'Leveza e conforto.'
+                 )">
+
+                <img src="../img/niketech.png"
+                     alt="Nike Tech">
+
+                <h3>
+                    Nike Tech
+                </h3>
+
+                <p>
+                    Leveza e conforto.
+                </p>
+
+            </div>
+
+            <!-- ================= PRODUTO 6 ================= -->
+
+            <div class="produto"
+                 onclick="abrirDetalhes(
+                 'Nike Dunk',
+                 '../img/nikedunk.png',
+                 'Modelo casual com estilo urbano.'
+                 )">
+
+                <img src="../img/nikedunk.png"
+                     alt="Nike Dunk">
+
+                <h3>
+                    Nike Dunk
+                </h3>
+
+                <p>
+                    Modelo casual com estilo urbano.
+                </p>
+
+            </div>
+
+            <!-- ================= PRODUTO 7 ================= -->
+
+            <div class="produto"
+                 onclick="abrirDetalhes(
+                 'Calça Nike Club',
+                 '../img/calçanikeclub.png',
+                 'Conforto ideal.'
+                 )">
+
+                <img src="../img/calçanikeclub.png"
+                     alt="Calça Nike Club">
+
+                <h3>
+                    Calça Nike Club
+                </h3>
+
+                <p>
+                    Conforto ideal.
+                </p>
+
+            </div>
+
+            <!-- ================= PRODUTO 8 ================= -->
+
+            <div class="produto"
+                 onclick="abrirDetalhes(
+                 'Boné Nike Club',
+                 '../img/bonenikeclub.png',
+                 'Visual retrô inspirado no basquete.'
+                 )">
+
+                <img src="../img/bonenikeclub.png"
+                     alt="Boné Nike Club">
+
+                <h3>
+                    Boné Nike Club
+                </h3>
+
+                <p>
+                    Visual retrô inspirado no basquete.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= RODAPÉ ================= -->
+
+    <footer>
+
+        <!-- LOGO -->
+        <img src="../img/simbolonike.png"
+             class="logo_footer"
+             alt="Logo Nike Rodapé">
+
+        <!-- TEXTO -->
+        <p>
+            Pedidos online:
+        </p>
+
+        <!-- INSTAGRAM -->
+        <a href="https://www.instagram.com/"
+           target="_blank">
+
+            @Nike
+
+        </a>
+
+    </footer>
+
+</body>
+</html>

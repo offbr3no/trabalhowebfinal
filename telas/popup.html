@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <!-- ================= CONFIGURAÇÕES ================= -->
+
+    <meta charset="UTF-8">
+
+    <!-- TÍTULO -->
+    <title>Detalhes do Produto</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+          href="../css/popup.css">
+
+</head>
+
+<body>
+
+    <!-- ================= CONTAINER ================= -->
+
+    <div class="container">
+
+        <!-- ================= CARD PRODUTO ================= -->
+
+        <div class="produto">
+
+            <!-- ================= IMAGEM ================= -->
+
+            <div class="imagemProduto">
+
+                <!-- Imagem recebida pela URL -->
+                <img id="imagemProduto">
+
+            </div>
+
+            <!-- ================= INFORMAÇÕES ================= -->
+
+            <div class="infoProduto">
+
+                <!-- NOME -->
+                <h1 id="nomeProduto"></h1>
+
+                <!-- DESCRIÇÃO -->
+                <p class="descricao"
+                   id="descricaoProduto">
+
+                </p>
+
+                <!-- PREÇO -->
+                <h2 class="preco">
+                    R$ 599,90
+                </h2>
+
+                <!-- ================= DETALHES ================= -->
+
+                <div class="detalhes">
+
+                    <p>
+                        <strong>Marca:</strong>
+                        Nike
+                    </p>
+
+                    <p>
+                        <strong>Cor:</strong>
+                        Preto
+                    </p>
+
+                    <p>
+                        <strong>Tamanho:</strong>
+                        38 ao 43
+                    </p>
+
+                    <p>
+                        <strong>Frete:</strong>
+                        Grátis
+                    </p>
+
+                    <p>
+                        <strong>Entrega:</strong>
+                        3 a 7 dias úteis
+                    </p>
+
+                </div>
+
+                <!-- ================= BOTÕES ================= -->
+
+                <div class="botoes">
+
+                    <!-- BOTÃO COMPRAR -->
+                    <button class="comprar">
+
+                        Comprar Agora
+
+                    </button>
+
+                    <!-- BOTÃO CARRINHO -->
+                    <button class="carrinho">
+
+                        Adicionar ao Carrinho
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script>
+
+        /* ================= PARÂMETROS URL ================= */
+
+        // Pega os parâmetros da URL
+        const params = new URLSearchParams(window.location.search);
+
+
+
+        /* ================= DADOS PRODUTO ================= */
+
+        // Recebe os dados enviados pela URL
+        const produto = params.get("produto");
+
+        const imagem = params.get("imagem");
+
+        const descricao = params.get("descricao");
+
+
+
+        /* ================= EXIBE NA TELA ================= */
+
+        // Nome do produto
+        document.getElementById("nomeProduto").innerText = produto;
+
+        // Imagem do produto
+        document.getElementById("imagemProduto").src = imagem;
+
+        // Descrição do produto
+        document.getElementById("descricaoProduto").innerText = descricao;
+
+    </script>
+
+</body>
+</html>

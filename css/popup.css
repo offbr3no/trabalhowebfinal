@@ -1,0 +1,177 @@
+/* ================= BODY ================= */
+
+body{
+    margin: 0;
+    padding: 0;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background: #f2f2f2;
+}
+
+/* ================= CONTAINER ================= */
+
+.container{
+
+    width: 90%;
+    max-width: 1200px;
+
+    margin: 50px auto;
+
+}
+
+/* ================= CARD DO PRODUTO ================= */
+
+.produto{
+
+    background-color: white;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 50px;
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+
+}
+
+/* ================= IMAGEM ================= */
+
+.imagemProduto img{
+
+    width: 450px;
+
+    transition: 0.3s;
+
+}
+
+/* Efeito ao passar o mouse */
+.imagemProduto img:hover{
+
+    transform: scale(1.05);
+
+}
+
+/* ================= INFORMAÇÕES ================= */
+
+.infoProduto{
+
+    flex: 1;
+
+    text-align: left;
+
+}
+
+/* Título */
+.infoProduto h1{
+
+    font-size: 50px;
+
+    margin-bottom: 20px;
+
+}
+
+/* Descrição */
+.descricao{
+
+    font-size: 22px;
+
+    color: #555;
+
+    line-height: 35px;
+
+    margin-bottom: 25px;
+
+}
+
+/* Preço */
+.preco{
+
+    font-size: 45px;
+
+    color: #0a8f08;
+
+    margin-bottom: 25px;
+
+}
+
+/* ================= DETALHES ================= */
+
+.detalhes p{
+
+    font-size: 20px;
+
+    margin: 12px 0;
+
+}
+
+/* ================= BOTÕES ================= */
+
+.botoes{
+
+    margin-top: 35px;
+
+    display: flex;
+
+    gap: 20px;
+
+}
+
+/* Configuração geral dos botões */
+button{
+
+    border: none;
+
+    padding: 18px 35px;
+
+    font-size: 18px;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+/* ================= BOTÃO COMPRAR ================= */
+
+.comprar{
+
+    background-color: black;
+
+    color: white;
+
+}
+
+/* Hover botão comprar */
+.comprar:hover{
+
+    background-color: #222;
+
+    transform: translateY(-3px);
+
+}
+
+/* ================= BOTÃO CARRINHO ================= */
+
+.carrinho{
+
+    background-color: #e5e5e5;
+
+}
+
+/* Hover botão carrinho */
+.carrinho:hover{
+
+    background-color: #d4d4d4;
+
+    transform: translateY(-3px);
+
+}

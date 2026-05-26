@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <!-- ================= CONFIGURAÇÕES ================= -->
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <!-- TÍTULO -->
+    <title>Contatos</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+          href="../css/contatos.css">
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <!-- LOGO -->
+        <img src="../img/simbolonike.png"
+             class="logo"
+             alt="Nike">
+
+        <!-- MENU -->
+        <nav>
+
+            <ul>
+
+                <!-- HOME -->
+                <li>
+                    <a href="../index.html">
+                        Home
+                    </a>
+                </li>
+
+                <!-- PRODUTOS -->
+                <li>
+                    <a href="produtos.html">
+                        Produtos
+                    </a>
+                </li>
+
+                <!-- CONTATOS -->
+                <li>
+                    <a href="contatos.html"
+                       class="ativo">
+
+                        Contatos
+
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- ================= FORMULÁRIO ================= -->
+
+    <section class="container">
+
+        <div class="contato_box">
+
+            <!-- TÍTULO -->
+            <div class="titulo">
+
+                <!-- LOGO -->
+                <img src="../img/simbolonike.png"
+                     class="logo_form"
+                     alt="Logo Nike">
+
+                <!-- TEXTO -->
+                <h1>
+                    Contatos
+                </h1>
+
+            </div>
+
+            <!-- DESCRIÇÃO -->
+            <p class="texto">
+                Será uma alegria te atender!
+            </p>
+
+            <p class="texto">
+                Preencha o formulário abaixo.
+            </p>
+
+            <!-- FORMULÁRIO -->
+            <form id="formulario">
+
+                <fieldset>
+
+                    <!-- LEGENDA -->
+                    <legend>
+                        Dados Pessoais
+                    </legend>
+
+                    <!-- NOME -->
+                    <label>
+                        Nome
+                    </label>
+
+                    <input type="text"
+                           id="nome"
+                           required>
+
+                    <!-- EMAIL -->
+                    <label>
+                        E-mail
+                    </label>
+
+                    <input type="email"
+                           placeholder="email@gmail.com">
+
+                    <!-- TELEFONE -->
+                    <label>
+                        Telefone
+                    </label>
+
+                    <input type="tel"
+                           placeholder="(11) 99999-9999">
+
+                    <!-- MENSAGEM -->
+                    <label>
+                        Mensagem
+                    </label>
+
+                    <textarea required></textarea>
+
+                    <!-- RADIO -->
+                    <div class="radio">
+
+                        <p>
+                            Como prefere o contato?
+                        </p>
+
+                        <!-- EMAIL -->
+                        <input type="radio"
+                               name="contato">
+
+                        E-mail
+
+                        <!-- WHATSAPP -->
+                        <input type="radio"
+                               name="contato">
+
+                        Whatsapp
+
+                    </div>
+
+                    <!-- BOTÃO -->
+                    <button type="submit"
+                            class="botao">
+
+                        Enviar formulário
+
+                    </button>
+
+                </fieldset>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- JS -->
+    <script src="../js/contatos.js"></script>
+
+    <!-- ================= RODAPÉ ================= -->
+
+    <footer>
+
+        <!-- LOGO -->
+        <img src="../img/simbolonike.png"
+             class="logo_footer"
+             alt="Logo Nike Rodapé">
+
+        <!-- TEXTO -->
+        <p>
+            Pedidos online:
+        </p>
+
+        <!-- INSTAGRAM -->
+        <a href="https://www.instagram.com/"
+           target="_blank">
+
+            @Nike
+
+        </a>
+
+    </footer>
+
+</body>
+</html>
